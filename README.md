@@ -12,10 +12,10 @@
 
 ## What it does
 
-- **Simulate gameplay quests:** Simulates game processes to earn rewards.
-- **Complete video quests:** Reports watch progress via debug port.
-- **Zero credential sharing:** Works locally without accessing user tokens.
-- **Cross-platform support:** Runs on Windows, Linux, and macOS.
+- **Simulate gameplay quests:** Runs lightweight simulated process names matching Discord detectable games to earn play rewards.
+- **Complete video quests:** Reports watch progress directly through the local Discord debug port for trailer and video tasks.
+- **Zero credential sharing:** Interacts with your active local desktop session without reading, copying, or storing Discord tokens.
+- **Cross-platform support:** Operates on Windows, Linux, and macOS with native desktop scripts and one-line installers.
 
 ## Quick start
 
